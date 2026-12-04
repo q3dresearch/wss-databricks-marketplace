@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T16:45:58Z",
+  "generated_at": "2026-12-04T06:41:40Z",
   "note": "Inferred from the derived rows by `wss schema`, not hand-written. Regenerate after any derive.",
   "sources": {
     "databricks.marketplace.listings": {
@@ -15,7 +15,7 @@
     }
   },
   "observations": {
-    "rows": 79620,
+    "rows": 87582,
     "columns": [
       "series_id",
       "entity_id",
@@ -31,11 +31,12 @@
     "partitions": [
       "2026-09.csv.gz",
       "2026-10.csv.gz",
-      "2026-11.csv.gz"
+      "2026-11.csv.gz",
+      "2026-12.csv.gz"
     ],
     "series": {
       "databricks.marketplace.listings": {
-        "rows": 79620,
+        "rows": 87582,
         "entities": 2211,
         "entity_id_samples": [
           "0006d848-2ebc-488e-8297-55d98d6b7748",
@@ -56,7 +57,7 @@
   },
   "metrics": {
     "is_sample": {
-      "rows": 13290,
+      "rows": 14619,
       "unit": "",
       "type": "text",
       "series": [
@@ -70,7 +71,7 @@
       ]
     },
     "listed": {
-      "rows": 22110,
+      "rows": 24321,
       "unit": "count",
       "type": "bool",
       "series": [
@@ -84,7 +85,7 @@
       ]
     },
     "listing_name": {
-      "rows": 22110,
+      "rows": 24321,
       "unit": "",
       "type": "text",
       "series": [
@@ -100,7 +101,7 @@
       ]
     },
     "vendor": {
-      "rows": 22110,
+      "rows": 24321,
       "unit": "",
       "type": "text",
       "series": [
@@ -119,8 +120,8 @@
   "raw": {
     "files": 1,
     "bytes_on_disk": 118163,
-    "capture_dates": 10,
+    "capture_dates": 11,
     "first_capture": "2026-09-24T18:25:34Z",
-    "last_capture": "2026-11-26T16:45:54Z"
+    "last_capture": "2026-12-04T06:41:35Z"
   }
 }
