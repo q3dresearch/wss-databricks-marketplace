@@ -1,12 +1,12 @@
 # Data shape
 
-*Generated 2026-12-24T13:41:08Z by `wss schema` from the derived rows. Do not hand-edit — regenerate after any derive.*
+*Generated 2026-12-31T14:19:24Z by `wss schema` from the derived rows. Do not hand-edit — regenerate after any derive.*
 
 **You should not need to download anything to read this.**
 
-- **111,468 observations** across 4 partition(s), in **1 series**
-  - `databricks.marketplace.listings` — 111,468 rows, **2211 entities**
-- Raw: 1 file(s), 118,163 bytes on disk, 14 capture date(s), 2026-09-24 → 2026-12-24
+- **119,430 observations** across 4 partition(s), in **1 series**
+  - `databricks.marketplace.listings` — 119,430 rows, **2211 entities**
+- Raw: 1 file(s), 118,163 bytes on disk, 15 capture date(s), 2026-09-24 → 2026-12-31
 
 ## Sources
 
@@ -26,10 +26,10 @@ series_id, entity_id, observed_at, captured_at, metric, value, unit, source_id, 
 
 | metric | series | rows | entities | type | unit | distinct | range / samples |
 | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| `is_sample` | databricks.marketplace.listings | 18,606 | 1329 | text |  | 1 | `true` |
-| `listed` | databricks.marketplace.listings | 30,954 | 2211 | bool | count | 1 | `1` |
-| `listing_name` | databricks.marketplace.listings | 30,954 | 2211 | text |  | 2193 | `APISCRAPY_-SAMPLE-Amazon`, `APISCRAPY_-SAMPLE-B2B-Ma`, `APISCRAPY_-SAMPLE-Best-W` |
-| `vendor` | databricks.marketplace.listings | 30,954 | 2211 | text |  | 226 | `APISCRAPY`, `AWIS-Weather-Services`, `AccuWeather` |
+| `is_sample` | databricks.marketplace.listings | 19,935 | 1329 | text |  | 1 | `true` |
+| `listed` | databricks.marketplace.listings | 33,165 | 2211 | bool | count | 1 | `1` |
+| `listing_name` | databricks.marketplace.listings | 33,165 | 2211 | text |  | 2193 | `APISCRAPY_-SAMPLE-Amazon`, `APISCRAPY_-SAMPLE-B2B-Ma`, `APISCRAPY_-SAMPLE-Best-W` |
+| `vendor` | databricks.marketplace.listings | 33,165 | 2211 | text |  | 226 | `APISCRAPY`, `AWIS-Weather-Services`, `AccuWeather` |
 
 ## Partitions
 
